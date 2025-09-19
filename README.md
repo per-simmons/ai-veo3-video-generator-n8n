@@ -1,7 +1,7 @@
 # AI Video Generator with Google Veo3
 
 ## Overview
-This is an n8n automation built for a gaming YouTube client. I've stripped away the specific channel details but preserved the core automation process that generates AI videos and distributes them across social media platforms.
+This is an n8n automation built for a client that wanted to generate video content at scale with Google Veo 3. 
 
 ## What It Does
 - **AI Concept Generation**: Uses GPT-4.1 to create viral video ideas based on gaming topics
